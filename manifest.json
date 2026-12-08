@@ -1,0 +1,41 @@
+﻿{
+    "name":  "MY-VSCODE-ENVIRONMENT",
+    "version":  "1.0.0",
+    "backupId":  "20261207-211152",
+    "generatedAt":  "2026-12-07T21:11:52",
+    "source":  {
+                   "vscodeVersion":  "1.142.0",
+                   "commit":  "6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1",
+                   "arch":  "x64",
+                   "windows":  "Microsoft Windows NT 10.0.22631.0",
+                   "architecture":  "AMD64",
+                   "powershell":  "5.1.22621.2506",
+                   "userDataDir":  "C:\\Users\\Admin\\AppData\\Roaming\\Code\\User",
+                   "extensionsDir":  "C:\\Users\\Admin\\.vscode\\extensions"
+               },
+    "counts":  {
+                   "extensions":  41,
+                   "marketplace":  40,
+                   "local":  1,
+                   "configFiles":  4,
+                   "disabledExtensions":  1
+               },
+    "files":  {
+                  "settings":  true,
+                  "keybindings":  false,
+                  "argv":  true,
+                  "snippets":  [
+
+                               ],
+                  "sounds":  [
+                                 "keyboard.wav"
+                             ],
+                  "disabledExtensions":  [
+                                             "github.copilot-chat"
+                                         ],
+                  "localExtensions":  [
+                                          "local.opencode-hacker-1.0.0"
+                                      ]
+              },
+    "status":  "SUCCESS"
+}

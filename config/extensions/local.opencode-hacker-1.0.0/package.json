@@ -1,0 +1,22 @@
+{
+  "name": "opencode-hacker",
+  "displayName": "OpenCode Hacker",
+  "description": "VS Code theme matching the OpenCode hacker terminal palette",
+  "version": "1.0.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.40.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "OpenCode Hacker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/opencode-hacker.json"
+      }
+    ]
+  }
+}

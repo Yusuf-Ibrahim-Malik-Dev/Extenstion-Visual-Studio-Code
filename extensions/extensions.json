@@ -1,0 +1,371 @@
+﻿[
+    {
+        "id":  "2gua.rainbow-brackets",
+        "version":  "0.0.6",
+        "publisher":  "2gua",
+        "name":  "rainbow-brackets",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "aaron-bond.better-comments",
+        "version":  "3.2.0",
+        "publisher":  "aaron-bond",
+        "name":  "better-comments",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "adpyke.codesnap",
+        "version":  "1.3.4",
+        "publisher":  "adpyke",
+        "name":  "codesnap",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "aidanhsiao.vscode-animalese",
+        "version":  "0.2.5",
+        "publisher":  "aidanhsiao",
+        "name":  "vscode-animalese",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "amiralizadeh9480.laravel-extra-intellisense",
+        "version":  "0.7.4",
+        "publisher":  "amiralizadeh9480",
+        "name":  "laravel-extra-intellisense",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "bhavyajustchilll.power-mode-reborn",
+        "version":  "1.1.5",
+        "publisher":  "bhavyajustchilll",
+        "name":  "power-mode-reborn",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "bmewburn.vscode-intelephense-client",
+        "version":  "1.18.5",
+        "publisher":  "bmewburn",
+        "name":  "vscode-intelephense-client",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "bradlc.vscode-tailwindcss",
+        "version":  "0.16.0",
+        "publisher":  "bradlc",
+        "name":  "vscode-tailwindcss",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "christian-kohler.npm-intellisense",
+        "version":  "1.4.5",
+        "publisher":  "christian-kohler",
+        "name":  "npm-intellisense",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "christian-kohler.path-intellisense",
+        "version":  "2.10.0",
+        "publisher":  "christian-kohler",
+        "name":  "path-intellisense",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "dbaeumer.vscode-eslint",
+        "version":  "3.0.34",
+        "publisher":  "dbaeumer",
+        "name":  "vscode-eslint",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "dsznajder.es7-react-js-snippets",
+        "version":  "4.4.3",
+        "publisher":  "dsznajder",
+        "name":  "es7-react-js-snippets",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "eamodio.gitlens",
+        "version":  "19.7.0",
+        "publisher":  "eamodio",
+        "name":  "gitlens",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "ecmel.vscode-html-css",
+        "version":  "2.1.0",
+        "publisher":  "ecmel",
+        "name":  "vscode-html-css",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "editorconfig.editorconfig",
+        "version":  "0.18.2",
+        "publisher":  "editorconfig",
+        "name":  "editorconfig",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "esbenp.prettier-vscode",
+        "version":  "12.4.0",
+        "publisher":  "esbenp",
+        "name":  "prettier-vscode",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "formulahendry.auto-close-tag",
+        "version":  "0.5.15",
+        "publisher":  "formulahendry",
+        "name":  "auto-close-tag",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "formulahendry.auto-complete-tag",
+        "version":  "0.1.0",
+        "publisher":  "formulahendry",
+        "name":  "auto-complete-tag",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "formulahendry.auto-rename-tag",
+        "version":  "0.1.10",
+        "publisher":  "formulahendry",
+        "name":  "auto-rename-tag",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "gruntfuggly.todo-tree",
+        "version":  "0.0.226",
+        "publisher":  "gruntfuggly",
+        "name":  "todo-tree",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "icsharpcode.ilspy-vscode",
+        "version":  "1.0.0",
+        "publisher":  "icsharpcode",
+        "name":  "ilspy-vscode",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "local.opencode-hacker",
+        "version":  "1.0.0",
+        "publisher":  "local",
+        "name":  "opencode-hacker",
+        "source":  "local",
+        "installedViaCli":  false,
+        "path":  "C:\\Users\\Admin\\.vscode\\extensions\\local.opencode-hacker-1.0.0"
+    },
+    {
+        "id":  "mikestead.dotenv",
+        "version":  "1.0.1",
+        "publisher":  "mikestead",
+        "name":  "dotenv",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "ms-ceintl.vscode-language-pack-id",
+        "version":  "1.48.3",
+        "publisher":  "ms-ceintl",
+        "name":  "vscode-language-pack-id",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "ms-dotnettools.vscode-dotnet-runtime",
+        "version":  "3.2.0",
+        "publisher":  "ms-dotnettools",
+        "name":  "vscode-dotnet-runtime",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "naumovs.color-highlight",
+        "version":  "2.8.0",
+        "publisher":  "naumovs",
+        "name":  "color-highlight",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "oderwat.indent-rainbow",
+        "version":  "8.4.0",
+        "publisher":  "oderwat",
+        "name":  "indent-rainbow",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "pkief.material-icon-theme",
+        "version":  "5.41.0",
+        "publisher":  "pkief",
+        "name":  "material-icon-theme",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "prasannamurugan.tracer-code-flow",
+        "version":  "0.0.8",
+        "publisher":  "prasannamurugan",
+        "name":  "tracer-code-flow",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "ritwickdey.liveserver",
+        "version":  "5.7.10",
+        "publisher":  "ritwickdey",
+        "name":  "liveserver",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "robbowen.synthwave-vscode",
+        "version":  "0.1.20",
+        "publisher":  "robbowen",
+        "name":  "synthwave-vscode",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "seqcall.seqcall",
+        "version":  "0.1.1",
+        "publisher":  "seqcall",
+        "name":  "seqcall",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "shalldie.background",
+        "version":  "3.3.0",
+        "publisher":  "shalldie",
+        "name":  "background",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "s-nlf-fh.glassit",
+        "version":  "0.2.6",
+        "publisher":  "s-nlf-fh",
+        "name":  "glassit",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "streetsidesoftware.code-spell-checker",
+        "version":  "4.10.0",
+        "publisher":  "streetsidesoftware",
+        "name":  "code-spell-checker",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "subframe7536.custom-ui-style",
+        "version":  "0.7.3",
+        "publisher":  "subframe7536",
+        "name":  "custom-ui-style",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "thanh-huyio.hypertype",
+        "version":  "0.0.1",
+        "publisher":  "thanh-huyio",
+        "name":  "hypertype",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "tonybaloney.vscode-pets",
+        "version":  "1.37.0",
+        "publisher":  "tonybaloney",
+        "name":  "vscode-pets",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "usernamehw.errorlens",
+        "version":  "3.30.0",
+        "publisher":  "usernamehw",
+        "name":  "errorlens",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "vue.volar",
+        "version":  "3.4.1",
+        "publisher":  "vue",
+        "name":  "volar",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    },
+    {
+        "id":  "wix.vscode-import-cost",
+        "version":  "3.3.0",
+        "publisher":  "wix",
+        "name":  "vscode-import-cost",
+        "source":  "marketplace",
+        "installedViaCli":  true,
+        "path":  null
+    }
+]

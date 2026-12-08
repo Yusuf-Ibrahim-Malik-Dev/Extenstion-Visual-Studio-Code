@@ -1,0 +1,10 @@
+# Generated at runtime
+logs/
+backup/
+dist/_staging/
+dist/*.zip
+reports/secret-scan.md
+
+# Keep folder markers
+!logs/.gitkeep
+!backup/.gitkeep

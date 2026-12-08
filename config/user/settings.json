@@ -1,0 +1,68 @@
+﻿{
+  "workbench.iconTheme": "material-icon-theme",
+
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit",
+  },
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
+  },
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact", "vue"],
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact",
+    "vue-html": "html",
+    "blade": "html",
+  },
+  "editor.quickSuggestions": {
+    "strings": "on",
+  },
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "javascript.preferences.importModuleSpecifier": "relative",
+
+  "intelephense.format.enable": true,
+  "intelephense.environment.phpVersion": "8.3.0",
+  "LaravelExtraIntellisense.phpCommand": "php -r \"{code}\"",
+  "LaravelExtraIntellisense.modelsPaths": ["app", "app/Models"],
+
+  "errorLens.enabled": true,
+  "todo-tree.general.tags": ["TODO", "FIXME", "HACK", "NOTE", "XXX"],
+
+  "powermode.enabled": false,
+  "powermodeReborn.enabled": true,
+  "powermodeReborn.presets": "flames",
+  "powermodeReborn.combo.counterEnabled": true,
+  "powermodeReborn.shake.enabled": true,
+  "powermodeReborn.shake.intensity": 2,
+  "hypertype.enableSound": false,
+  "vscode-animalese.volume": 50,
+  "vscode-animalese.sounds.override": "C:\\Users\\Admin\\.vscode\\sounds\\keyboard.wav",
+  "vscode-animalese.intonation.pitchVariation": 60,
+
+  "workbench.colorTheme": "OpenCode Hacker",
+  "glassit.alpha": 200,
+  "glassit.step": 5,
+  "background.enabled": true,
+  "background.editor": {
+    "useFront": false,
+    "style": {
+      "opacity": 0.25,
+      "background-size": "cover",
+    },
+    "images": [
+      "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTIwIiBoZWlnaHQ9IjEwODAiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMDAwMDAwIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzBkMGQwZCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzFhMWExYSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZykiLz48L3N2Zz4=",
+    ],
+  },
+  "synthwave84.brightness": 0.45
+}
+
