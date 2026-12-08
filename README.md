@@ -1,87 +1,178 @@
-# MY-VSCODE-ENVIRONMENT
+# Extenstion Vcode
 
-Backup, migration, and automatic installation of my personal Visual Studio Code
-environment. Built from the actual configuration on the source machine (no
-invented extensions or settings).
+Cadangan (backup), migrasi, dan instalasi otomatis lingkungan Visual Studio Code pribadi saya.
 
-## What it does
+Project ini dibuat berdasarkan konfigurasi Visual Studio Code yang benar-benar digunakan pada komputer sumber, tanpa menambahkan ekstensi atau pengaturan yang tidak pernah digunakan.
 
-- Inventories **every** installed extension (marketplace + local/unpacked) with versions.
-- Backs up user `settings.json`, `keybindings.json`, `argv.json`, snippets, custom sound assets, and the disabled-extension state.
-- Restores all of it on a new Windows machine with one command, installing the **exact stored version** of each extension.
+## Fitur Utama
 
-## Quick start
+- Mendata **seluruh ekstensi** yang terpasang, baik dari Marketplace maupun ekstensi lokal/unpacked, termasuk nomor versinya.
+- Mencadangkan file konfigurasi pengguna seperti `settings.json`, `keybindings.json`, `argv.json`, snippets, aset suara kustom, serta status ekstensi yang dinonaktifkan.
+- Memulihkan seluruh konfigurasi tersebut ke komputer Windows baru hanya dengan satu perintah.
+- Menginstal ekstensi menggunakan **versi yang sama persis** dengan versi yang tersimpan dalam backup.
 
-### On the source machine (already configured)
+## Panduan Penggunaan Cepat
+
+### 1. Pada Komputer Sumber (Komputer yang Sudah Dikonfigurasi)
+
+Jalankan perintah berikut:
 
 ```bat
 backup.bat
 ```
 
-This audits VS Code, writes `extensions/extensions.txt` + `extensions.json`,
-copies config into `config/`, and saves a timestamped snapshot under `backup/`.
+Script ini akan melakukan pemindaian terhadap lingkungan Visual Studio Code dan:
 
-Then build the portable package:
+- Mengidentifikasi seluruh ekstensi yang terpasang.
+- Membuat daftar ekstensi di `extensions/extensions.txt` dan `extensions.json`.
+- Menyalin seluruh konfigurasi ke folder `config/`.
+- Menyimpan salinan cadangan dengan tanggal dan waktu pembuatan di folder `backup/`.
+
+Setelah proses backup selesai, buat paket portabel menggunakan perintah PowerShell berikut:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\package.ps1
 ```
 
-Result: `dist/MY-VSCODE-ENVIRONMENT.zip`.
+Hasilnya adalah file:
 
-### On a new laptop
+```text
+dist/Extenstion Vcode.zip
+```
 
-1. Install Visual Studio Code (enable **Add to PATH** during setup).
-2. Extract `MY-VSCODE-ENVIRONMENT.zip`.
-3. Run:
+File ZIP tersebut berisi seluruh konfigurasi dan kebutuhan migrasi Visual Studio Code yang siap dipindahkan ke komputer lain.
+
+### 2. Pada Laptop atau Komputer Baru
+
+Ikuti langkah-langkah berikut:
+
+1. Instal Visual Studio Code terlebih dahulu. Pastikan opsi **Add to PATH** diaktifkan saat proses instalasi.
+2. Ekstrak file `Extenstion Vcode.zip`.
+3. Jalankan file berikut:
 
 ```bat
 install.bat
 ```
 
-It will:
-1. Detect the `code` CLI.
-2. Install every missing extension at its **exact stored version** (skips already-installed ones; falls back to latest only if that version is gone).
-3. Deploy local/unpacked extensions (e.g. the `OpenCode Hacker` theme) and custom sounds.
-4. Back up any existing config to `backup/pre-restore-<timestamp>/` before restoring mine.
-5. Restore settings/keybindings/snippets/argv.
-6. Restore disabled-extension state (e.g. `github.copilot-chat` disabled).
-7. Validate JSON and write `reports/validation-report.md`.
+Script instalasi akan menjalankan beberapa proses secara otomatis:
 
-If step 6 reports "pending" (VS Code has not created its state database yet),
-open VS Code once, close it, then run `finish-setup.bat`.
+1. Mendeteksi apakah perintah CLI `code` sudah tersedia di sistem.
+2. Menginstal seluruh ekstensi yang belum tersedia menggunakan **versi yang sama persis** dengan versi yang tersimpan dalam backup. Ekstensi yang sudah terpasang akan dilewati. Jika versi tertentu sudah tidak tersedia, script akan menggunakan versi terbaru sebagai alternatif.
+3. Memasang kembali ekstensi lokal/unpacked, seperti tema `OpenCode Hacker`, serta mengembalikan aset suara kustom.
+4. Mencadangkan konfigurasi Visual Studio Code yang sudah ada sebelum menggantinya dengan konfigurasi dari backup. Cadangan disimpan di `backup/pre-restore-<timestamp>/`.
+5. Memulihkan seluruh pengaturan, termasuk `settings.json`, `keybindings.json`, snippets, dan `argv.json`.
+6. Mengembalikan status ekstensi yang dinonaktifkan, misalnya `github.copilot-chat` yang sebelumnya dinonaktifkan.
+7. Memvalidasi file JSON dan membuat laporan hasil validasi di `reports/validation-report.md`.
 
-Finally **reload/restart VS Code** so everything applies.
+**Catatan:** Jika pada langkah ke-6 muncul status `pending`, artinya Visual Studio Code belum membuat database status ekstensinya.
 
-## Useful options
+Untuk mengatasinya:
 
-| Command | Purpose |
-|---------|---------|
-| `install.bat -DryRun` | Show what would happen, change nothing |
-| `install.bat -Upgrade` | Force update installed extensions |
-| `install.bat -Latest` | Install newest versions instead of exact stored versions |
-| `finish-setup.bat` | Apply disabled-extension state after VS Code has run once |
-| `restore.bat` | Restore config only (no extensions) |
-| `powershell -File scripts\validate.ps1` | Compare machine vs backup |
-| `powershell -File scripts\scanner.ps1` | Show detected VS Code environment |
+1. Buka Visual Studio Code satu kali.
+2. Tutup kembali Visual Studio Code.
+3. Jalankan:
 
-## Structure
-
-```
-config/user/        settings.json, keybindings.json, argv.json, disabled-extensions.json, snippets/, sounds/
-config/extensions/  local/unpacked extensions bundled for redeploy
-extensions/         extensions.txt, extensions.json, reports, failed/unavailable lists
-scripts/            scanner, collectors, backup, install, validate, package
-documentation/      installation, configuration, migration, troubleshooting
-reports/            environment / configuration / validation / secret-scan
-backup/             timestamped snapshots + pre-restore backups
-dist/               MY-VSCODE-ENVIRONMENT.zip
+```bat
+finish-setup.bat
 ```
 
-## Security
+Terakhir, lakukan **Reload Window** atau restart Visual Studio Code agar seluruh konfigurasi diterapkan.
 
-- `scripts/detect-secrets.ps1` scans collected config for API keys/tokens/passwords and writes
-  `reports/secret-scan.md` (advisory only; nothing is auto-removed).
-- Review before sharing the ZIP publicly. Never commit secrets.
+## Opsi dan Perintah Tambahan
 
-See `documentation/` for details.
+| Perintah | Fungsi |
+|---|---|
+| `install.bat -DryRun` | Melihat seluruh proses yang akan dijalankan tanpa mengubah konfigurasi atau memasang apa pun. |
+| `install.bat -Upgrade` | Memaksa pembaruan ekstensi yang sudah terpasang. |
+| `install.bat -Latest` | Menginstal ekstensi menggunakan versi terbaru, bukan versi yang tersimpan dalam backup. |
+| `finish-setup.bat` | Menerapkan status ekstensi yang dinonaktifkan setelah Visual Studio Code dijalankan satu kali. |
+| `restore.bat` | Memulihkan konfigurasi saja tanpa menginstal ekstensi. |
+| `powershell -File scripts\validate.ps1` | Membandingkan konfigurasi komputer saat ini dengan data backup. |
+| `powershell -File scripts\scanner.ps1` | Menampilkan hasil pemindaian lingkungan Visual Studio Code. |
+
+## Struktur Folder Project
+
+```text
+Extenstion Vcode/
+│
+├── config/
+│   ├── user/
+│   │   ├── settings.json
+│   │   ├── keybindings.json
+│   │   ├── argv.json
+│   │   ├── disabled-extensions.json
+│   │   ├── snippets/
+│   │   └── sounds/
+│   │
+│   └── extensions/
+│       └── Ekstensi lokal/unpacked untuk instalasi ulang
+│
+├── extensions/
+│   ├── extensions.txt
+│   ├── extensions.json
+│   ├── reports/
+│   ├── failed/
+│   └── unavailable/
+│
+├── scripts/
+│   ├── scanner
+│   ├── collectors
+│   ├── backup
+│   ├── install
+│   ├── validate
+│   └── package
+│
+├── documentation/
+│   ├── Panduan instalasi
+│   ├── Dokumentasi konfigurasi
+│   ├── Panduan migrasi
+│   └── Panduan pemecahan masalah
+│
+├── reports/
+│   ├── environment
+│   ├── configuration
+│   ├── validation
+│   └── secret-scan
+│
+├── backup/
+│   └── Snapshot backup berdasarkan tanggal dan waktu
+│       serta cadangan konfigurasi sebelum pemulihan
+│
+└── dist/
+    └── Extenstion Vcode.zip
+```
+
+## Keamanan
+
+Project ini dilengkapi dengan fitur pemeriksaan informasi sensitif untuk membantu mencegah kebocoran data.
+
+File `scripts/detect-secrets.ps1` berfungsi untuk memindai konfigurasi yang dikumpulkan dan mendeteksi kemungkinan adanya:
+
+- API Key.
+- Access Token.
+- Password.
+- Informasi autentikasi lainnya.
+
+Hasil pemindaian akan disimpan dalam:
+
+```text
+reports/secret-scan.md
+```
+
+**Penting:** Pemeriksaan ini hanya memberikan laporan atau peringatan. Tidak ada informasi yang secara otomatis dihapus dari file konfigurasi.
+
+Sebelum membagikan file ZIP secara publik, periksa terlebih dahulu hasil pemindaian untuk memastikan tidak ada informasi rahasia yang ikut terbawa.
+
+Jangan pernah mengunggah API Key, token, password, atau informasi sensitif lainnya ke repositori publik GitHub.
+
+## Dokumentasi Lebih Lanjut
+
+Untuk mengetahui penjelasan lebih lengkap mengenai instalasi, konfigurasi, migrasi, dan pemecahan masalah, silakan lihat folder:
+
+```text
+documentation/
+```
+
+---
+
+**Extenstion Vcode** — Solusi pencadangan, pemulihan, dan migrasi lingkungan Visual Studio Code secara otomatis, praktis, dan konsisten antarperangkat.
