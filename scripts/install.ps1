@@ -110,6 +110,23 @@ if (-not $NoExtensions) {
                 if (Test-Path -LiteralPath $dest) { Remove-Item -LiteralPath $dest -Recurse -Force }
                 if (-not (Test-Path -LiteralPath $info.ExtensionsDir)) { New-Item -ItemType Directory -Path $info.ExtensionsDir -Force | Out-Null }
                 Copy-Item -LiteralPath $src.FullName -Destination $dest -Recurse -Force
+                # Drop any stale .obsolete marker so VS Code keeps (and loads) the folder.
+                $obsoletePath = Join-Path $info.ExtensionsDir '.obsolete'
+                if (Test-Path -LiteralPath $obsoletePath) {
+                    try {
+                        $obsolete = Get-Content -LiteralPath $obsoletePath -Raw | ConvertFrom-Json
+                        if ($obsolete.PSObject.Properties.Name -contains $src.Name) {
+                            $obsolete.PSObject.Properties.Remove($src.Name)
+                            if ($obsolete.PSObject.Properties.Name.Count -gt 0) {
+                                $obsolete | ConvertTo-Json -Compress | Set-Content -LiteralPath $obsoletePath -Encoding UTF8
+                            } else {
+                                Remove-Item -LiteralPath $obsoletePath -Force
+                            }
+                        }
+                    } catch {
+                        Write-Log ("could not update .obsolete marker: {0}" -f $_.Exception.Message) -Level WARN
+                    }
+                }
                 Write-Log ("deployed local extension: {0}" -f $src.Name) -Level OK
             } catch {
                 Write-Log ("failed to deploy local extension {0}: {1}" -f $src.Name, $_.Exception.Message) -Level ERR

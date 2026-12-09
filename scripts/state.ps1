@@ -13,6 +13,7 @@ using System.Runtime.InteropServices;
 using System.Text;
 public static class Sq {
   public const int OK = 0;
+  public const int DONE = 101;
   [DllImport("winsqlite3.dll", CallingConvention=CallingConvention.Cdecl)] public static extern int sqlite3_open(byte[] f, out IntPtr db);
   [DllImport("winsqlite3.dll", CallingConvention=CallingConvention.Cdecl)] public static extern int sqlite3_prepare_v2(IntPtr db, byte[] sql, int n, out IntPtr st, IntPtr tail);
   [DllImport("winsqlite3.dll", CallingConvention=CallingConvention.Cdecl)] public static extern int sqlite3_step(IntPtr st);
@@ -43,7 +44,8 @@ public static class Sq {
     int rc = sqlite3_prepare_v2(db, sql, sql.Length, out st, IntPtr.Zero);
     if (rc != OK) { sqlite3_close(db); return rc; }
     sqlite3_bind_text(st, 1, U8Z(val), -1, new IntPtr(-1));
-    rc = sqlite3_step(st); sqlite3_finalize(st); sqlite3_close(db); return rc;
+    rc = sqlite3_step(st); sqlite3_finalize(st); sqlite3_close(db);
+    return (rc == DONE) ? OK : rc;
   }
 
   static byte[] U8Z(string s) { byte[] b = Encoding.UTF8.GetBytes(s); byte[] z = new byte[b.Length + 1]; Array.Copy(b, z, b.Length); return z; }
